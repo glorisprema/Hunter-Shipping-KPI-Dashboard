@@ -15,7 +15,7 @@ Executive logistics dashboard to track On-Time Delivery, late shipments & carrie
 - **$277** Avg Shipping Cost | **$267K** Total Cost
 - **38.8%** Cancelled Rate - Key Problem Found
 
-![Dashboard](Logistics Dashboard.png)
+![Dashboard](Logistics%20Dashboard.png)
 
 ### 🔧 Tech Stack
 
